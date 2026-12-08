@@ -13,7 +13,8 @@ PUNCH = "and the agenda quietly resigned."
 LINE = SETUP + ESCALATION + PUNCH
 
 # Gate: one line, 1-280 UTF-8 characters.
-assert 1 <= len(LINE) <= 280, f"entry must be 1-280 chars, got {len(LINE)}"
+MAX_CHARS = 280
+assert 1 <= len(LINE) <= MAX_CHARS, f"entry must be 1-{MAX_CHARS} chars, got {len(LINE)}"
 assert "\n" not in LINE, "entry must be a single line"
 
 
